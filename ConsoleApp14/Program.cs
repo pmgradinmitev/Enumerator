@@ -4,10 +4,11 @@
     {
         static void Main(string[] args)
         {
-            var myNumbers = new MyNumbers();
-            foreach (var number in myNumbers)
+            var bag = new CandyBag();
+
+            foreach (var candy in bag)
             {
-                Console.WriteLine(number);
+                Console.WriteLine(candy);
             }
         }
     }
