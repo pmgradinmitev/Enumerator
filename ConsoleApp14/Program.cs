@@ -4,11 +4,14 @@
     {
         static void Main(string[] args)
         {
-            var myNumbers = new MyNumbers();
-            foreach (var number in myNumbers)
-            {
-                Console.WriteLine(number);
-            }
+            SampleClass sample = new SampleClass();
+            IControl control = sample;
+            ISurface surface = sample;
+
+            // The following lines all call the same method.
+            sample.Paint();
+            control.Paint();
+            surface.Paint();
         }
     }
 }
